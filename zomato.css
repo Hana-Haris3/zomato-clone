@@ -1,0 +1,1340 @@
+* {
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 0%;
+}
+
+#section1 {
+    position: relative;
+    height: 100vh;
+
+}
+
+#bgvideo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.section1-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    padding-bottom: 4%;
+    gap: 25px;
+
+
+}
+
+.section1-text,
+.cards,
+#scroll {
+    position: relative;
+    z-index: 1;
+}
+
+.section1-text h2,
+h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bolder;
+    color: white;
+}
+
+.section1-text p {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+}
+
+#scroll p {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.card1 img {
+    height: 50px;
+    width: 150px;
+}
+
+#order {
+    display: none;
+}
+
+.cards :hover {
+    transition: .5s;
+    scale: 1.1;
+}
+
+#section2 {
+    height: 100vh;
+    background-color: rgb(253, 253, 253);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#momos {
+    position: absolute;
+    top: 70px;
+    right: 200px;
+    animation-name: momosAnimation;
+    animation-duration: 2s;
+}
+
+@keyframes momosAnimation {
+    0% {
+        right: 0px;
+        top: 250px;
+    }
+}
+
+#burger2 {
+    position: absolute;
+    left: 200px;
+    top: 200px;
+    animation-name: burgerAnimation;
+    animation-duration: 2s;
+}
+
+@keyframes burgerAnimation {
+    0% {
+        right: 0px;
+        top: 250px;
+    }
+}
+
+#pizza {
+    position: absolute;
+    bottom: 200px;
+    right: 200px;
+    animation-name: pizzaAnimation;
+    animation-duration: 2s;
+}
+
+@keyframes pizzaAnimation {
+    0% {
+        right: 0px;
+        top: 250px;
+    }
+}
+
+#section2-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#section2-text1 {
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(139, 65, 65);
+}
+
+#section2-text2 {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#section2-cards {
+    width: calc(100%/1.5);
+    height: 15vh;
+    position: absolute;
+    bottom: 90px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    padding: 25px;
+    border-radius: 40px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.section2-card1 {
+    display: flex;
+    gap: 20px;
+    border-right: 1px solid black;
+    padding-right: 20px;
+}
+
+.section2-card1 .text {
+    display: flex;
+    flex-direction: column;
+}
+
+.section2-card1 img {
+    height: 50px;
+    width: 50px;
+}
+
+.section2-card1 .text .word {
+    font-size: 20px;
+}
+
+.section2-card1 .text .number {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#section3 {
+    background-color: color-mix(in srgb, rgb(194, 136, 146) 10%, white 50%);
+    height: 120vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#section-3-text {
+    text-align: center;
+    margin-top: 100px;
+}
+
+#s3-main-text {
+    font-size: 50px;
+    font-weight: bold;
+    color: rgb(189, 42, 67);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#s3-sub-text {
+    font-size: 20px;
+    color: gray;
+}
+
+#s3-cards {
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.s3-sub-cards {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 5px;
+}
+
+.gridleft {
+    background-color: rgb(243, 243, 232);
+    border-radius: 10px;
+    padding: 10px;
+    height: calc(100%/1);
+    width: calc(100%/1.2);
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.gridleft img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 90px;
+
+}
+
+#phone {
+    height: calc(100%/3.5);
+    width: calc(100%/3.5);
+    position: relative;
+    animation-name: phoneAnimation;
+    animation-duration: 2s;
+}
+
+@keyframes phoneAnimation {
+    from {
+        bottom: -200px
+    }
+
+    to {
+        bottom: 0;
+    }
+}
+
+#calendar {
+    background-color: rgb(243, 243, 232);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: calc(100%/0.6);
+    width: calc(100%/0.3);
+    position: absolute;
+    top: 150px;
+    left: 70px;
+    text-align: center;
+    font-size: 15px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+#calendar img {
+    height: calc(100%/1.7);
+    width: calc(100%/0.9);
+}
+
+.gridright {
+    background-color: rgb(243, 243, 232);
+    border-radius: 10px;
+    padding: 10px;
+    height: calc(100%/1);
+    width: calc(100%/1.2);
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.gridright img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 90px;
+}
+
+#section4 {
+    background: radial-gradient(110% 20% at bottom, transparent 50%, rgb(2, 2, 2) 51%);
+    mask: radial-gradient(60% 120px at top, transparent 100%, black);
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.coins {
+    position: absolute;
+}
+
+#coin1 {
+    top: 90px;
+    left: 20px;
+}
+
+#coin2 {
+    top: 80px;
+    right: 30px;
+}
+
+#coin3 {
+    bottom: 0px;
+    right: 200px;
+}
+
+#s4-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#gold {
+    height: calc(100%/2);
+    width: calc(100%/1.6);
+}
+
+#s4-subtext1 {
+    color: goldenrod;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#s4-subtext2 {
+    font-size: 20px;
+    color: goldenrod;
+    margin-top: 20px;
+}
+
+.s4-subimg {
+    display: flex;
+    flex-direction: row;
+
+}
+
+#s4-text2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.s4-subimg-text1 {
+    display: flex;
+    color: white;
+    font-size: 20px;
+}
+
+.s4-subimg-text2 {
+    display: flex;
+    color: white;
+    font-size: 15px;
+}
+
+.s4-textdiv {
+    padding-top: 20px;
+    text-align: start;
+    padding-left: 10px;
+}
+
+#section5 {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+#section5-text1 {
+    text-align: center;
+    font-size: 20px;
+    margin-top: 30px;
+    color: rgb(168, 160, 151);
+}
+
+#section5-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+
+}
+
+.section5-subcards {
+    margin-top: 30px;
+    height: calc(100%/0.9);
+    width: calc(100%/1.5);
+    border-radius: 30px;
+}
+
+.section5-subcards img {
+    height: 100px;
+    width: 100px;
+    border-radius: 30px;
+    margin-top: 50px;
+
+}
+
+#zomatos {
+    display: none;
+}
+
+.section5-subcards {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.section5-subcards:hover {
+    transition: .5s;
+    scale: 1.1;
+}
+
+.title {
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.section5-subtext {
+    text-align: center;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.check {
+    margin-top: 20px;
+}
+
+#zomatologo {
+    background-image: linear-gradient(to bottom, rgb(156, 102, 102), rgb(255, 255, 251));
+    border: 3px solid rgb(156, 102, 102);
+}
+
+#blinkit {
+    background-image: linear-gradient(to bottom, rgb(243, 241, 131), rgb(255, 255, 251));
+    border: 3px solid rgb(243, 241, 131);
+
+}
+
+#district {
+    background-image: linear-gradient(to bottom, rgb(198, 159, 235), rgb(255, 255, 251));
+    border: 3px solid rgb(198, 159, 235);
+}
+
+#hyper {
+    background-image: linear-gradient(to bottom, rgb(189, 94, 94), rgb(255, 255, 251));
+    border: 3px solid rgb(189, 94, 94);
+}
+
+#section6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#section6-card {
+    margin-top: 150px;
+    height: 80vh;
+    width: 80vw;
+    background-color: rgb(235, 231, 232);
+    border: 3px solid rgb(182, 134, 142);
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px
+}
+
+#section6-subcard {
+    display: flex;
+    flex-direction: column;
+
+}
+
+#mainText {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#subText {
+    font-size: 20px;
+}
+
+#Download {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.subcard-card {
+    height: 10vh;
+    width: 15vw;
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#phone2 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: phoneAnimation;
+    animation-duration: 2s;
+}
+
+@keyframes phoneAnimation {
+    from {
+        bottom: -200px
+    }
+
+    to {
+        bottom: 0;
+    }
+}
+
+#phone2-img {
+    height: 400px;
+}
+
+#qr-img {
+    position: absolute;
+    bottom: 70px;
+    right: 90px;
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+#phone2 span {
+    position: absolute;
+    text-align: center;
+    top: 70px;
+    right: 90px;
+    font-size: 15px;
+}
+
+#section7 {
+    margin-top: 100px;
+    height: 90vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    color: white;
+}
+
+#footerBorder {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    max-width: 90%;
+    border-bottom: 3px solid white;
+    padding-bottom: 30px;
+    gap: 40px;
+}
+
+.s7-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    max-width: 200px;
+}
+
+#s7-zomato {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+
+#subhead {
+    font-size: 16px;
+    color: rgb(200, 200, 200);
+}
+
+#footer-sub {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.sub-words {
+    font-size: 14px;
+    color: rgb(212, 212, 212);
+    cursor: pointer;
+}
+
+.sub-words:hover {
+    text-decoration: underline;
+}
+
+.s7-footer img {
+    height: 40px;
+    margin-top: 10px;
+}
+
+@media screen and (max-width: 992px) {
+
+    .section1-text h2 {
+        margin-top: 350px;
+
+    }
+
+    .section1-text h2,
+    h1 {
+        font-size: 30px;
+    }
+
+    .section1-text p {
+
+        font-size: 10px;
+    }
+
+    .card1 img {
+        height: 50px;
+        max-width: 150px;
+        width: 100%;
+    }
+
+    #section2 {
+        height: 50vh;
+    }
+
+    #momos {
+        position: absolute;
+        top: 80px;
+        right: 110px;
+        height: 180px;
+        max-width: 180px;
+        animation-name: momosAnimation;
+        animation-duration: 2s;
+    }
+
+    @keyframes momosAnimation {
+        0% {
+            right: 0px;
+            top: 250px;
+        }
+    }
+
+    #burger2 {
+        position: absolute;
+        left: 70px;
+        top: 100px;
+        height: 180px;
+        max-width: 180px;
+        animation-name: burgerAnimation;
+        animation-duration: 2s;
+    }
+
+    @keyframes burgerAnimation {
+        0% {
+            right: 0px;
+            top: 250px;
+        }
+    }
+
+    #pizza {
+        position: absolute;
+        bottom: 150px;
+        right: 90px;
+        height: 180px;
+        max-width: 180px;
+        animation-name: pizzaAnimation;
+        animation-duration: 2s;
+    }
+
+    @keyframes pizzaAnimation {
+        0% {
+            right: 0px;
+            top: 250px;
+        }
+    }
+
+    #section2-text1 {
+        font-size: 50px;
+    }
+
+    #section2-text2 {
+        font-size: 15px;
+        margin-top: 20px;
+    }
+
+    #section2-cards {
+        height: 10vh;
+    }
+
+    .section2-card1 img {
+        height: 30px;
+        width: 30px;
+    }
+
+    #section3 {
+
+        height: 50vh;
+
+    }
+
+    #section4 {
+        height: 60vh;
+    }
+
+    #coin1 {
+        top: 100px;
+        left: 100px;
+    }
+
+    #coin2 {
+        top: 100px;
+        right: 50px;
+    }
+
+
+    #coin3 {
+        bottom: 50px;
+        right: 200px;
+    }
+
+    #section5 {
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #section5-cards {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 10px;
+        max-width: 50%;
+
+    }
+
+    .section5-subcards {
+        height: 300px;
+        max-width: 200px;
+    }
+
+    #section6 {
+        height: 50vh;
+    }
+
+    #section6-card {
+        margin-top: 70px;
+        height: 36vh;
+        max-width: 70vw;
+        gap: 10px
+    }
+
+    #mainText {
+        font-size: 30px;
+    }
+
+    #subText {
+        font-size: 20px;
+    }
+
+    .subcard-card {
+        max-height: 5vh;
+        max-width: 15vw;
+        background-color: black;
+        border-radius: 10px;
+        margin-top: 15px;
+    }
+
+
+    #phone2-img {
+        height: 300px;
+    }
+
+    #qr-img {
+        position: absolute;
+        bottom: 50px;
+        right: 70px;
+        height: 150px;
+        max-width: 150px;
+    }
+
+    #phone2 span {
+        position: absolute;
+        text-align: center;
+        top: 90px;
+        right: 30px;
+        font-size: 15px;
+    }
+
+    #section7 {
+        margin-top: 100px;
+        height: 20vh;
+        width: 100%;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 50px 0;
+        color: white;
+    }
+
+    #footerBorder {
+        margin-top: 60px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        max-width: 90%;
+        border-bottom: 3px solid white;
+        padding-bottom: 30px;
+        gap: 0px;
+    }
+
+    .s7-footer {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0px;
+        width: calc(100%/2);
+    }
+
+    #s7-zomato {
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+    }
+
+    #subhead {
+        font-size: 16px;
+        color: rgb(200, 200, 200);
+    }
+
+    #footer-sub {
+        font-size: 18px;
+        color: white;
+        margin-bottom: 10px;
+    }
+
+    .sub-words {
+        font-size: 14px;
+        color: rgb(212, 212, 212);
+        cursor: pointer;
+    }
+
+    .sub-words:hover {
+        text-decoration: underline;
+    }
+
+    .s7-footer img {
+        height: 40px;
+        margin-top: 10px;
+    }
+
+
+}
+@media (max-width: 768px) { 
+     .cards {
+        display: none;
+    }
+
+    #order {
+        background-color: rgb(221, 66, 39);
+        height: 80px;
+        width: 80%;
+        display: block;
+        border-radius: 5px;
+        color: white;
+        font-size: 15px;
+        border: none;
+        padding: 5px;
+    }
+
+    #section2 {
+        height: 100vh;
+        background-color: rgb(253, 253, 253);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    #momos,
+    #burger2,
+    #pizza {
+        height: 100px;
+        width: 100px;
+    }
+
+    #momos {
+        position: absolute;
+        top: 70px;
+        right: 80px;
+    }
+
+    #burger2 {
+
+        left: 50px;
+        top: 100px;
+    }
+
+    #pizza {
+        position: absolute;
+        top: 200px;
+        right: 50px;
+    }
+
+    #section2-text {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #section2-text1 {
+        font-size: 35px;
+    }
+
+    #section2-text2 {
+        font-size: 10px;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    #section2-cards {
+        width: calc(100%/1.3);
+        gap: 0px;
+    }
+
+    .section2-card1 img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .section2-card1 .text .word {
+        font-size: 10px;
+    }
+
+    .section2-card1 .text .number {
+        font-size: 15px;
+    }
+
+    #section3 {
+        background-color: color-mix(in srgb, rgb(194, 136, 146) 10%, white 50%);
+        height: 100vh;
+    }
+
+    #section-3-text {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    #s3-main-text {
+        font-size: 20px;
+        font-weight: bold;
+        color: rgb(189, 42, 67);
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    #s3-sub-text {
+        font-size: 15px;
+        color: gray;
+    }
+
+    #s3-cards {
+        gap: 5px;
+    }
+
+    #phone {
+        display: none;
+    }
+
+
+    #section4 {
+        background: radial-gradient(110% 1% at bottom, transparent 50%, rgb(2, 2, 2) 51%);
+        mask: radial-gradient(30% 1px at top, transparent 100%, black);
+        height: 90vh;
+    }
+
+    #coin1 {
+        top: 10px;
+        left: 20px;
+    }
+
+    #coin2 {
+        top: 10px;
+        right: 10px;
+        height: 100px;
+        width: 100px;
+    }
+
+    #coin3 {
+        bottom: 0px;
+        right: 60px;
+    }
+
+    #s4-subtext1 {
+        font-size: 15px;
+    }
+
+    #s4-subtext2 {
+        font-size: 15px;
+    }
+
+    #s4-text2 {
+        gap: 20px;
+    }
+
+    .s4-subimg-text1 {
+        font-size: 15px;
+    }
+
+    .s4-subimg-text2 {
+        font-size: 12px;
+    }
+
+    #logo {
+        display: none;
+    }
+
+    #section5 {
+        height: 60vh;
+    }
+
+    #section5-text1 {
+        font-size: 20px;
+        margin-top: 0px;
+    }
+
+    #section5-cards {
+        display: none;
+    }
+
+    #zomatos {
+        display: block;
+        margin-top: 10px;
+    }
+
+    #zomatos img {
+        border-radius: 20px;
+    }
+
+    #mainText {
+        font-size: 30px;
+    }
+
+    #subText {
+        font-size: 15px;
+    }
+
+    #phone2 {
+        display: none;
+    }
+
+    #section7 {
+        margin-top: 100px;
+        height: 100vh;
+    }
+
+    #footerBorder {
+        flex-wrap: wrap;
+        max-width: 100%;
+        border-bottom: none;
+        gap: 40px;
+        padding: 10px;
+    }
+
+    .s7-footer {
+        gap: 10px;
+        max-width: 100px;
+    }
+ }
+@media only screen and (max-width: 600px) {
+    .cards {
+        display: none;
+    }
+
+    #order {
+        background-color: rgb(221, 66, 39);
+        height: 80px;
+        width: 80%;
+        display: block;
+        border-radius: 5px;
+        color: white;
+        font-size: 15px;
+        border: none;
+        padding: 5px;
+    }
+
+    #section2 {
+        height: 100vh;
+        background-color: rgb(253, 253, 253);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    #momos,
+    #burger2,
+    #pizza {
+        height: 100px;
+        width: 100px;
+    }
+
+    #momos {
+        position: absolute;
+        top: 70px;
+        right: 80px;
+    }
+
+    #burger2 {
+
+        left: 50px;
+        top: 100px;
+    }
+
+    #pizza {
+        position: absolute;
+        top: 200px;
+        right: 50px;
+    }
+
+    #section2-text {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #section2-text1 {
+        font-size: 35px;
+    }
+
+    #section2-text2 {
+        font-size: 10px;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    #section2-cards {
+        width: calc(100%/1.3);
+        gap: 0px;
+    }
+
+    .section2-card1 img {
+        height: 30px;
+        width: 30px;
+    }
+
+    .section2-card1 .text .word {
+        font-size: 10px;
+    }
+
+    .section2-card1 .text .number {
+        font-size: 15px;
+    }
+
+    #section3 {
+        background-color: color-mix(in srgb, rgb(194, 136, 146) 10%, white 50%);
+        height: 100vh;
+    }
+
+    #section-3-text {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    #s3-main-text {
+        font-size: 20px;
+        font-weight: bold;
+        color: rgb(189, 42, 67);
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    #s3-sub-text {
+        font-size: 15px;
+        color: gray;
+    }
+
+    #s3-cards {
+        gap: 5px;
+    }
+
+    #phone {
+        display: none;
+    }
+
+
+    #section4 {
+        background: radial-gradient(110% 1% at bottom, transparent 50%, rgb(2, 2, 2) 51%);
+        mask: radial-gradient(30% 1px at top, transparent 100%, black);
+        height: 90vh;
+    }
+
+    #coin1 {
+        top: 10px;
+        left: 20px;
+    }
+
+    #coin2 {
+        top: 10px;
+        right: 10px;
+        height: 100px;
+        width: 100px;
+    }
+
+    #coin3 {
+        bottom: 0px;
+        right: 60px;
+    }
+
+    #s4-subtext1 {
+        font-size: 15px;
+    }
+
+    #s4-subtext2 {
+        font-size: 15px;
+    }
+
+    #s4-text2 {
+        gap: 20px;
+    }
+
+    .s4-subimg-text1 {
+        font-size: 15px;
+    }
+
+    .s4-subimg-text2 {
+        font-size: 12px;
+    }
+
+    #logo {
+        display: none;
+    }
+
+    #section5 {
+        height: 60vh;
+    }
+
+    #section5-text1 {
+        font-size: 20px;
+        margin-top: 0px;
+    }
+
+    #section5-cards {
+        display: none;
+    }
+
+    #zomatos {
+        display: block;
+        margin-top: 10px;
+    }
+
+    #zomatos img {
+        border-radius: 20px;
+    }
+
+    #mainText {
+        font-size: 30px;
+    }
+
+    #subText {
+        font-size: 15px;
+    }
+
+    #phone2 {
+        display: none;
+    }
+
+    #section7 {
+        margin-top: 100px;
+        height: 100vh;
+    }
+
+    #footerBorder {
+        flex-wrap: wrap;
+        max-width: 100%;
+        border-bottom: none;
+        gap: 40px;
+        padding: 10px;
+    }
+
+    .s7-footer {
+        gap: 10px;
+        max-width: 100px;
+    }
+}
